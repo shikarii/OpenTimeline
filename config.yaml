@@ -1,0 +1,7 @@
+# Default development configuration for FOE services.
+# Override with FOE_* environment variables.
+
+listen_addr: "0.0.0.0:8080"
+database_url: "postgres://foe:foe_dev@localhost:5432/foe"
+redis_url: "redis://localhost:6379"
+kafka_brokers: "localhost:19092"

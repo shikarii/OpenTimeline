@@ -1,0 +1,24 @@
+[package]
+name = "feed-api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { path = "../../libs/common" }
+contracts = { path = "../../libs/contracts" }
+foe-config = { path = "../../libs/foe-config" }
+telemetry = { path = "../../libs/telemetry" }
+storage = { path = "../../libs/storage" }
+timeline = { path = "../../libs/timeline" }
+ranking = { path = "../../libs/ranking" }
+axum = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+tower-http = { workspace = true }
+base64 = { workspace = true }
+redis = { workspace = true }
+sqlx = { workspace = true }

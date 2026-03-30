@@ -1,0 +1,10 @@
+/target
+**/*.rs.bk
+*.swp
+*.swo
+.env
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

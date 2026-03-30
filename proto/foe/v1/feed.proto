@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package foe.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// A single post in a user's feed.
+message FeedEntry {
+  string post_id = 1;
+  string author_id = 2;
+  string content = 3;
+  double score = 4;
+  google.protobuf.Timestamp published_at = 5;
+}
+
+// Cursor-based pagination token (opaque to clients).
+message FeedCursor {
+  double last_score = 1;
+  string last_post_id = 2;
+}

@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package foe.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// Event envelope for all domain events flowing through Redpanda.
+message FeedEvent {
+  string event_id = 1;
+  string idempotency_key = 2;
+  google.protobuf.Timestamp created_at = 3;
+  oneof payload {
+    PostCreated post_created = 10;
+    PostDeleted post_deleted = 11;
+    FollowChanged follow_changed = 12;
+  }
+}
+
+message PostCreated {
+  string post_id = 1;
+  string author_id = 2;
+  string content = 3;
+  google.protobuf.Timestamp published_at = 4;
+}
+
+message PostDeleted {
+  string post_id = 1;
+  string author_id = 2;
+}
+
+message FollowChanged {
+  string follower_id = 1;
+  string followee_id = 2;
+  Action action = 3;
+
+  enum Action {
+    ACTION_UNSPECIFIED = 0;
+    ACTION_FOLLOW = 1;
+    ACTION_UNFOLLOW = 2;
+  }
+}

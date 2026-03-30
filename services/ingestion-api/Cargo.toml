@@ -1,0 +1,25 @@
+[package]
+name = "ingestion-api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { path = "../../libs/common" }
+contracts = { path = "../../libs/contracts" }
+foe-config = { path = "../../libs/foe-config" }
+telemetry = { path = "../../libs/telemetry" }
+storage = { path = "../../libs/storage" }
+events = { path = "../../libs/events" }
+idempotency = { path = "../../libs/idempotency" }
+axum = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+tower-http = { workspace = true }
+prost-types = { workspace = true }
+time = { workspace = true }
+sqlx = { workspace = true }
+redis = { workspace = true }

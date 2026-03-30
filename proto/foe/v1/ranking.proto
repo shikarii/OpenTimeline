@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package foe.v1;
+
+// Ranking signal attached to feed entries for scoring.
+message RankingSignal {
+  string post_id = 1;
+  double recency_score = 2;
+  double affinity_score = 3;
+  double combined_score = 4;
+}
